@@ -1,0 +1,233 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 62.5%;
+}
+
+/* Corpo geral */
+body {
+  background-color: #1f252c;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* Cabeçalho */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 1rem 9%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+  background-color: #1f252c(236, 227, 227, 0.7);
+  backdrop-filter: blur(5px);
+}
+
+.logo {
+  font-size: 3rem;
+  color: #f8961e;
+  font-weight: 800;
+  transition: 0.3s ease;
+  text-decoration: none;
+}
+
+.logo:hover {
+  transform: scale(1.1);
+}
+
+nav a {
+  font-size: 1.8rem;
+  color: white;
+  margin-left: 4rem;
+  font-weight: 500;
+  transition: 0.3s ease;
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a.active {
+  color: white;
+  
+  
+}
+
+/* Seção principal */
+section {
+  padding: 8rem 9%;
+}
+
+/* HOME */
+.home {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8rem;
+  background-color: #1f252c;
+  min-height: 100vh;
+  text-align: left;
+}
+
+.home-img img {
+  width: 485px;
+  height: auto;
+  border-radius: 0;
+  border: none;
+  box-shadow: none;
+  transition: 0.3s ease;
+}
+
+.home-img img:hover {
+  transform: scale(1.05);
+}
+
+.home-content h1 {
+  font-size: 6rem;
+  font-weight: 700;
+}
+
+.home-content h3 {
+  font-size: 3rem;
+  color: #f8961e;
+}
+
+.home-content p {
+  font-size: 1.8rem;
+  margin-top: 1rem;
+  color: #ccc;
+}
+
+/* Tópicos */
+.topicos {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  padding: 5rem 2rem;
+  background-color: #1f252c;
+}
+
+.topico {
+  width: 320px;
+  padding: 20px;
+  background-color: #f8961e;
+  border-radius: 20px;
+  text-align: justify;
+  color: #ffffff; /* letras brancas */
+  opacity: 0;
+  transform: translateY(60px);
+  transition: all 0.6s ease-out;
+  font-size: 1.6rem; 
+  line-height: 1.6; 
+  text-shadow: 0 0 25px rgba(0,0,0,0.3);
+}
+.topico.visivel {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.topico:target {
+  transform: translateY(0) scale(1.03); /* mantém efeito de entrada */
+  box-shadow: 0 0 25px rgba(244, 0, 0, 0.895);
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+/* Título */
+.topico h3 {
+  font-size: 2.2rem; 
+  margin-bottom: 1rem;
+  color: #fff;
+  text-align: center;
+}
+
+/* Parágrafos */
+.topico p {
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+}
+
+/* Listas */
+.topico ul {
+  font-size: 1.6rem;
+  padding-left: 1.5rem;
+}
+
+.topico li {
+  margin-bottom: 0.5rem;
+  list-style-type: disc;
+}
+
+.topico.visivel {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.topico img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.topico h3 {
+  font-size: 2.4rem;
+  margin-bottom: 10px;
+  color: #000;
+}
+
+.topico p {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.topico a {
+  display: inline-block;
+  background-color: #333;
+  color: #fff;
+  padding: 8px 15px;
+  border-radius: 8px;
+  font-size: 1.4rem;
+  transition: 0.3s;
+}
+
+.topico a:hover {
+  background-color: #000;
+}
+
+/* Rodapé */
+footer {
+  background-color: #111;
+  padding: 2rem;
+  color: white;
+  font-size: 1.5rem;
+  text-align: center;
+  margin-top: 3rem;
+}
+
+/* Responsividade */
+@media (max-width: 995px) {
+  .home {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .home-img img {
+    width: 250px;
+  }
+
+  .home-content h1 {
+    font-size: 4rem;
+  }
+
+  .topicos {
+    flex-direction: column;
+    align-items: center;
+  }
+}

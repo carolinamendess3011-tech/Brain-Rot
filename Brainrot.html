@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brainrot</title>
+<link rel="stylesheet" href="Css.css">
+</head>
+<body>
+
+<!-- Cabeçalho -->
+<header class="capa">
+    <a href="#" class="logo">Brain Rot</a>
+    <nav>
+        <a href="#" class="active">O que é?</a>
+        <a href="#causas">Causas</a>
+        <a href="#consequencias">Consequências</a>
+        <a href="#como-evitar">Como evitar</a>
+    
+    </nav>
+</header>
+
+<!-- Capa principal -->
+<section class="home">
+    <div class="home-img">
+        <img src="Imagens/C.png" alt="Imagem principal">
+    </div>
+    <div class="home-content">
+        <h1><span>Brain Rot</span></h1>
+        <h3>O que é?</h3>
+        <p>O termo Brain rot — traduzido livremente como “apodrecimento do cérebro” — ganhou destaque em 2024 e foi eleito a Palavra do Ano pelo Dicionário Oxford. Utilizado de forma coloquial, ele descreve um estado de esgotamento mental e intelectual provocado pelo consumo excessivo de conteúdo online pouco estimulantes e altamente repetitivos, impactando principalmente adolescentes e jovens adultos. </p>
+        <p>Esse fenômeno está diretamente relacionado ao uso prolongado das redes sociais, onde somos expostos a uma enxurrada de informações fragmentadas, rápidas e frequentemente superficiais. Com o tempo, esse padrão de consumo afeta negativamente a capacidade de concentração, a criatividade e o raciocínio, deixando o cérebro em um estado de letargia. </p>
+        <p>Estar atento a esse comportamento e buscar um consumo de conteúdo mais consciente e qualitativo é essencial para preservar a saúde mental e o bom funcionamento cognitivo. </p>
+        
+    </div>
+</section>
+
+<!-- Tópicos -->
+<section class="topicos">
+    <div class="topico" id="causas">
+        <h3>Causas</h3>
+        <img src="Imagens/HR.png" alt="Imagem Tópico 1">
+        <p>O brain rot acontece, principalmente, pelo uso excessivo de telas e redes sociais, que expõem o cérebro a muitas informações rápidas e de pouca qualidade. Isso faz com que ele se acostume a estímulos fáceis, sem exigir esforço mental. </p>
+        <p>As redes sociais usam o chamado “infinite scroll”, um sistema que recomenda vídeos e conteúdos sem parar, mantendo o usuário preso por horas. Esse processo estimula a liberação de dopamina, o neurotransmissor ligado ao prazer e à motivação.</p>
+        <p>Como o cérebro recebe dopamina constantemente, ele começa a buscar esse prazer o tempo todo, criando um ciclo viciante que pode prejudicar a concentração, a criatividade e o raciocínio.</p>
+    
+    </div>
+
+    <div class="topico" id="consequencias">
+        <h3>Consequências</h3>
+        <img src="Imagens/conseq.png" alt="Imagem Tópico 2">
+        <p>Estudos mostram que isso pode afetar áreas ligadas à atenção, memória e controle emocional, reduzindo a capacidade de foco e de aprendizado. </p>
+        <p>O uso prolongado de dispositivos digitais pode enfraquecer conexões entre o córtex pré-frontal e o estriado, regiões essenciais para a concentração e o autocontrole. Em crianças e adolescentes, há relatos de problemas de linguagem, dependência digital e maior risco de sintomas de TDAH e ansiedade.</p>
+        <p>As consequências mais comuns são:</p>
+        <ul>
+            <li><strong>Dificuldade de concentração:</strong> por causa da mente distraída e acelerada;</li>
+            <li><strong>Diminuição da criatividade:</strong>Diminuição da criatividade;</li>
+            <li><strong>Problemas de memória e aprendizado:</strong>devido ao excesso de informações irrelevantes;</li>
+            <li><strong>Ansiedade, irritabilidade e fadiga mental:</strong>causadas pela constante estimulação;</li>
+            <li><strong>Dificuldade em tomar decisões:</strong>pela falta de clareza mental e foco.</li>
+        </ul>
+       
+    </div>
+
+    <div class="topico" id="como-evitar">
+        <h3>Como evitar</h3>
+        <img src="Imagens/P1.png" alt="Imagem Tópico 3">
+        <p>Práticas que diminuem os efeitos do "brain rot":</p>
+        <ul>
+            <li><strong>Limite de tela:</strong> defina horários específicos para o uso de dispositivos e evite o consumo passivo de conteúdos digitais.</li>
+            <li><strong>Priorize informações de qualidade:</strong>busque fontes confiáveis e conteúdos que estimulem o pensamento crítico. </li>
+            <li><strong>Diversifique suas atividades:</strong>inclua tarefas que exercitem diferentes habilidades, como leitura, escrita, jogos de estratégia e exercícios físicos.</li>
+            <li><strong>Cultive hobbies:</strong>dedique tempo a atividades prazerosas que estimulem a criatividade e o bem-estar</li>
+        </ul>
+
+    </div>
+</section>
+
+<!-- Rodapé -->
+<footer>
+    <p>© 2025 | Desenvolvido por Carolina M. & Gabriela R.</p>
+</footer>
+
+<!-- Script de animação ao rolar -->
+<script>
+const elementos = document.querySelectorAll('.topico');
+
+function aparecerAoRolar() {
+  elementos.forEach(el => {
+    const topo = el.getBoundingClientRect().top;
+    if (topo < window.innerHeight - 100) {
+      el.classList.add('visivel');
+    }
+  });
+}
+
+window.addEventListener('scroll', aparecerAoRolar);
+aparecerAoRolar();
+</script>
+
+</body>
+</html>
